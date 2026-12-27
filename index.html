@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CatPhotoApp</title>
+<style>
+body{font-family:Arial,sans-serif;text-align:center;background:#fff7e6;color:#222;margin:0;padding:24px}
+h1{font-size:64px;margin:16px}
+p{font-size:36px}
+img{width:min(92vw,700px);height:auto;border-radius:24px;margin:16px auto;display:block}
+button{font-size:36px;padding:18px 34px;margin:10px;border:0;border-radius:999px;background:#ff9f43;color:#fff;cursor:pointer}
+#message{font-size:40px;font-weight:bold;min-height:56px}
+</style>
+</head>
+<body>
+<h1>CatPhotoApp</h1>
+<p>Look at the cat.</p>
+<img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80" alt="A real cat looking at the camera">
+<div>
+<button onclick="say('Purr purr. Nice stroke.')">Stroke</button>
+<button onclick="say('Jump! Play time!')">Play</button>
+<button onclick="say('Shh. Sleep time.')">Sleep</button>
+</div>
+<p id="message">Tap a button.</p>
+<img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=900&q=80" alt="A real cat resting">
+<p>Cute cat.</p>
+<img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?auto=format&fit=crop&w=900&q=80" alt="Two real cats together">
+<p>Happy cats.</p>
+<script>function say(t){document.getElementById('message').textContent=t;}</script>
+</body>
+</html>
